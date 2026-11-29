@@ -1,0 +1,7 @@
+l=int(input("Enter the Length :"))
+b=int(input("Enter the Breadth :"))
+Area=(l*b)
+Perimeter=(2*(l*b))
+print("----------------------------------")
+print("Area = ",Area)
+print("perimeter =",Perimeter)
